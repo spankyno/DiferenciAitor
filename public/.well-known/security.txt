@@ -1,0 +1,4 @@
+Contact: mailto:blog.cottage627@passinbox.com
+Expires: 2027-06-30T23:59:59.000Z
+Preferred-Languages: es, en
+Canonical: https://diferenciaitor.vercel.app/.well-known/security.txt
