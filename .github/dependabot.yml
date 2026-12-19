@@ -5,7 +5,16 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 5
+    ignore:
+      # Los saltos mayores se hacen a mano y probados, no por PR automático:
+      # eslint 10 rompe eslint-plugin-react-hooks 5.x, y typescript/jsdom
+      # mayores pueden cambiar comportamiento sin avisar.
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
